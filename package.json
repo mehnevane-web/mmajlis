@@ -1,0 +1,8 @@
+{
+  "name": "mmajlis",
+  "version": "2.0.0",
+  "description": "مجلس - محادثة خاصة بغرف ورموز دعوة ومكالمات، بدون أي مكتبات خارجية",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test/smoke.js" },
+  "engines": { "node": ">=18" }
+}

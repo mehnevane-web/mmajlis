@@ -1,0 +1,10 @@
+{
+  "name": "mmajlis",
+  "main": "cloudflare/worker.mjs",
+  "compatibility_date": "2026-06-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+  "durable_objects": { "bindings": [{ "name": "MAJLIS", "class_name": "Majlis" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Majlis"] }],
+  "observability": { "enabled": true }
+}
